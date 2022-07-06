@@ -9,8 +9,12 @@ This is a basic test app to exercise React/Firebase usage.
 Tutorial https://www.youtube.com/watch?v=P0x0LmiknJc
 
 ** Doing
+
 * V0.0.2 Add simple authentication.
+
+Tutorial https://www.youtube.com/watch?v=PKwu15ldZ7k
 
 ** ToDo **
 
-* V0.0.3 Add a simple Firebase Object Store.
+* V0.0.3 Add a simple Firebase Storage.
+* V0.0.4 Add a simple NoSQL DB Firestore.
