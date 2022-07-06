@@ -12,7 +12,7 @@ Tutorial https://www.youtube.com/watch?v=P0x0LmiknJc
 
 * V0.0.2 Add simple authentication.
 
-Tutorial https://www.youtube.com/watch?v=PKwu15ldZ7k
+Tutorial [Tut 2](https://www.youtube.com/watch?v=PKwu15ldZ7k)
 Note: Must remember to remove the localhost from Authentication:Authorised Domains for Production!
 
 **ToDo**
