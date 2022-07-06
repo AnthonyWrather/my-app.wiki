@@ -2,7 +2,7 @@ Welcome to the my-app wiki!
 
 This is a basic test app to exercise React/Firebase usage.
 
-**** Done **
+****** Done
 
 * V0.0.1 Has just a basic Firebase hosted WebApp with a full CI/CD pipeline.
 
