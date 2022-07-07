@@ -10,15 +10,20 @@ Tutorial: [Getting started with Firebase Hosting (and GitHub Actions!) - Firebas
 
 Note: Also added a custom domain. [My App](https://my-app.anthonywrather.me.uk/)
 
-**Doing**
-
 * V0.0.2 Add simple authentication.
 
 Tutorial: [React Authentication Crash Course With Firebase And Routing](https://www.youtube.com/watch?v=PKwu15ldZ7k)
 
 Note: Must remember to remove the localhost from Authentication:Authorised Domains for Production!
 
-**ToDo**
+**Doing**
 
 * V0.0.3 Add a simple Firebase Storage.
 * V0.0.4 Add a simple NoSQL DB Firestore.
+
+Tutorial [Build a Photo Gallery With React & Firebase](https://www.youtube.com/watch?v=vUe91uOx7R0)
+
+**ToDo**
+
+Add the Ruby backend.
+
