@@ -29,3 +29,7 @@ Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.c
 
 Add the Ruby backend.
 
+**FYI**
+
+You can use this [site](https://temp-mail.org/en/) for temporary email addresses.
+
