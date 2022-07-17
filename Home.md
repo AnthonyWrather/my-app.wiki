@@ -22,7 +22,7 @@ Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.c
 
 **Doing**
 
-* V0.0.4 Improve the UI.
+* V0.0.4 Improve the UI or add Cloud side thumbnail generation.
 
 Tutorial [Build a Photo Gallery With React & Firebase](https://www.youtube.com/watch?v=vUe91uOx7R0)
 
@@ -31,6 +31,9 @@ Tutorial [Automatically generate thumbnails using Cloud Functions](https://githu
 **ToDo**
 
 Add the Ruby backend.
+
+Tutorial [Firebase On Rails 7 (ToDo App) - A Beginner's Guide](https://www.youtube.com/watch?v=x73-uoXboPQ)
+
 
 **FYI**
 
