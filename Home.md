@@ -35,6 +35,7 @@ Documentation [Authenticate with Firebase Anonymously Using JavaScript](https://
 ---
 Add the Ruby backend.
 
+Tutorial [Running Rails on Google Cloud](https://cloud.google.com/ruby/rails)  
 Tutorial [Firebase On Rails 7 (ToDo App) - A Beginner's Guide](https://www.youtube.com/watch?v=x73-uoXboPQ)  
 Tutorial [Create and deploy a HTTP Cloud Function by using Ruby](https://cloud.google.com/functions/docs/create-deploy-http-ruby)  
 
