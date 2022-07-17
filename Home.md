@@ -4,7 +4,6 @@ This is a basic test app to exercise React/Firebase usage.
 
 **Done**
 ---
-
 * V0.0.1 Has just a basic Firebase hosted WebApp with a full CI/CD pipeline.
 
 Tutorial: [Getting started with Firebase Hosting (and GitHub Actions!) - Firebase Fundamentals](https://www.youtube.com/watch?v=P0x0LmiknJc)
@@ -24,21 +23,19 @@ Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.c
 **Doing**
 ---
 
-**ToDo React/Node.js/Firebase**
+**ToDo (React/Node.js/Firebase)**
 ---
-
 * V0.0.? Improve the UI or add Cloud Functions for thumbnail generation.
 
 Tutorial [Build a Photo Gallery With React & Firebase](https://www.youtube.com/watch?v=vUe91uOx7R0)
 
 Tutorial [Automatically generate thumbnails using Cloud Functions](https://github.com/firebase/functions-samples/tree/main/generate-thumbnail)
 
-**ToDo Rails/Ruby/Firebase**
+**ToDo (Rails/Ruby/Firebase)**
 ---
 Add the Ruby backend.
 
 Tutorial [Firebase On Rails 7 (ToDo App) - A Beginner's Guide](https://www.youtube.com/watch?v=x73-uoXboPQ)
-
 
 **FYI**
 ---
