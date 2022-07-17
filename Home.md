@@ -18,7 +18,7 @@ Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.c
 
 **Doing**
 ---  
-Watch this [space](https://www.istockphoto.com/photo/modern-art-concept-with-stripe-painted-heart-3d-illustration-gm1128922878-298039832).  
+Watch this [space](https://cdn.spacetelescope.org/archives/images/screen/heic1501a.jpg).  
 
 **ToDo (React/Node.js/Firebase)**
 ---
