@@ -16,14 +16,17 @@ Tutorial: [React Authentication Crash Course With Firebase And Routing](https://
 
 Note: Must remember to remove the localhost from Authentication:Authorised Domains for Production!
 
+* V0.0.3 Add simple Firebase Storage and Firebase Firestore usage.
+
+Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.com/watch?v=6XTRElVAZ9Y&list=PLZlA0Gpn_vH8R73tUlJ9VNWwTCZCq28YX&index=1&t=3s)
+
 **Doing**
 
-* V0.0.3 Add a simple Firebase Storage.
-* V0.0.4 Add a simple NoSQL DB Firestore.
+* V0.0.4 Improve the UI.
 
 Tutorial [Build a Photo Gallery With React & Firebase](https://www.youtube.com/watch?v=vUe91uOx7R0)
 
-Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.com/watch?v=6XTRElVAZ9Y&list=PLZlA0Gpn_vH8R73tUlJ9VNWwTCZCq28YX&index=1&t=3s)
+
 
 **ToDo**
 
