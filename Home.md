@@ -5,7 +5,9 @@ This is a basic test app to exercise React/Firebase usage.
 ---
 * V0.0.1 Has just a basic Firebase hosted WebApp with a full CI/CD pipeline.  
 Tutorial: [Getting started with Firebase Hosting (and GitHub Actions!) - Firebase Fundamentals](https://www.youtube.com/watch?v=P0x0LmiknJc)  
-Note: Also added a custom domain. [My App](https://my-app.anthonywrather.me.uk/)
+Note: 
+Also added a [custom domain](https://firebase.google.com/docs/hosting/custom-domain).  
+[My App](https://my-app.anthonywrather.me.uk/)  
 
 * V0.0.2 Add simple authentication.  
 Tutorial: [React Authentication Crash Course With Firebase And Routing](https://www.youtube.com/watch?v=PKwu15ldZ7k).  
