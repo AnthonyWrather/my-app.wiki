@@ -7,14 +7,12 @@ This is a basic test app to exercise React/Firebase usage.
 Tutorial: [Getting started with Firebase Hosting (and GitHub Actions!) - Firebase Fundamentals](https://www.youtube.com/watch?v=P0x0LmiknJc)  
 Note: Also added a custom domain. [My App](https://my-app.anthonywrather.me.uk/)
 
-* V0.0.2 Add simple authentication.
-
-Tutorial: [React Authentication Crash Course With Firebase And Routing](https://www.youtube.com/watch?v=PKwu15ldZ7k). 
+* V0.0.2 Add simple authentication.  
+Tutorial: [React Authentication Crash Course With Firebase And Routing](https://www.youtube.com/watch?v=PKwu15ldZ7k).  
 Note: Must remember to remove the localhost from Authentication:Authorised Domains for Production!
 
-* V0.0.3 Add simple Firebase Storage and Firebase Firestore usage.
-
-Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.com/watch?v=6XTRElVAZ9Y&list=PLZlA0Gpn_vH8R73tUlJ9VNWwTCZCq28YX&index=1&t=3s)
+* V0.0.3 Add simple Firebase Storage and Firebase Firestore usage.  
+Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.com/watch?v=6XTRElVAZ9Y&list=PLZlA0Gpn_vH8R73tUlJ9VNWwTCZCq28YX&index=1&t=3s)  
 
 **Doing**
 ---
@@ -23,8 +21,7 @@ Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.c
 ---
 * V0.0.? Improve the UI or add Cloud Functions for thumbnail generation.
 
-Tutorial [Build a Photo Gallery With React & Firebase](https://www.youtube.com/watch?v=vUe91uOx7R0)
-
+Tutorial [Build a Photo Gallery With React & Firebase](https://www.youtube.com/watch?v=vUe91uOx7R0)  
 Tutorial [Automatically generate thumbnails using Cloud Functions](https://github.com/firebase/functions-samples/tree/main/generate-thumbnail)
 
 **ToDo (Rails/Ruby/Firebase)**
