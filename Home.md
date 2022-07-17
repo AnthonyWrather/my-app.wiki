@@ -41,6 +41,6 @@ Tutorial [Firebase On Rails 7 (ToDo App) - A Beginner's Guide](https://www.youtu
 
 
 **FYI**
-
+---
 You can use this [site](https://temp-mail.org/en/) for temporary email addresses.
 
