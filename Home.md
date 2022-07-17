@@ -1,5 +1,4 @@
-Welcome to the my-app wiki!
-
+Welcome to the my-app wiki!  
 This is a basic test app to exercise React/Firebase usage.
 
 **Done**
