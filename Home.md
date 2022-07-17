@@ -25,7 +25,8 @@ Tutorial [Build a Photo Gallery With React & Firebase](https://www.youtube.com/w
 Tutorial [Automatically generate thumbnails using Cloud Functions](https://www.youtube.com/watch?v=x73-uoXboPQ)  
 Repo     [Automatically generate thumbnails using Cloud Functions](https://github.com/firebase/functions-samples/tree/main/generate-thumbnail)  
 
-Maybe look at **Chat** functionality (online support) and **Guest User** management (convert Guest account to registered user).
+Maybe look at **Chat** functionality (online support) and **Guest User** management (convert Guest account to registered user).  
+Documentation [Authenticate with Firebase Anonymously Using JavaScript](https://firebase.google.com/docs/auth/web/anonymous-auth?hl=en&authuser=0)  
 
 **ToDo (Rails/Ruby/Firebase)**
 ---
