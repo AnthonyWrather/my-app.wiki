@@ -22,7 +22,8 @@ Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.c
 * V0.0.? Improve the UI or add Cloud Functions for thumbnail generation.
 
 Tutorial [Build a Photo Gallery With React & Firebase](https://www.youtube.com/watch?v=vUe91uOx7R0)  
-Tutorial [Automatically generate thumbnails using Cloud Functions](https://github.com/firebase/functions-samples/tree/main/generate-thumbnail)  
+Tutorial [Automatically generate thumbnails using Cloud Functions](https://www.youtube.com/watch?v=x73-uoXboPQ)  
+Repo[Automatically generate thumbnails using Cloud Functions](https://github.com/firebase/functions-samples/tree/main/generate-thumbnail)  
 
 Maybe look at **Chat** functionality (online support) and **Guest User** management (convert Guest account to registered user).
 
