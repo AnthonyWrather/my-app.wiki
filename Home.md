@@ -22,8 +22,10 @@ Note: Must remember to remove the localhost from Authentication:Authorised Domai
 Tutorial [How To Build A Google Drive Clone With Firebase](https://www.youtube.com/watch?v=6XTRElVAZ9Y&list=PLZlA0Gpn_vH8R73tUlJ9VNWwTCZCq28YX&index=1&t=3s)
 
 **Doing**
+---
 
 **ToDo React/Node.js/Firebase**
+---
 
 * V0.0.? Improve the UI or add Cloud Functions for thumbnail generation.
 
@@ -32,7 +34,7 @@ Tutorial [Build a Photo Gallery With React & Firebase](https://www.youtube.com/w
 Tutorial [Automatically generate thumbnails using Cloud Functions](https://github.com/firebase/functions-samples/tree/main/generate-thumbnail)
 
 **ToDo Rails/Ruby/Firebase**
-
+---
 Add the Ruby backend.
 
 Tutorial [Firebase On Rails 7 (ToDo App) - A Beginner's Guide](https://www.youtube.com/watch?v=x73-uoXboPQ)
